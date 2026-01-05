@@ -1,0 +1,25 @@
+.btn {
+  background-color: orange;
+  color: black;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 1px solid black;
+  justify-content: space-around;
+}
+.btn:hover {
+  transform: scale(1.05);
+  background-color: orange;
+}
+.back {
+  padding: "8px 15px";
+  height: max-content;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 5px;
+  margin-bottom: 15px;
+}
+.back:hover {
+  transform: scale(1.05);
+}

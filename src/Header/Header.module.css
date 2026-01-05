@@ -1,0 +1,80 @@
+
+
+ .header {
+  width: 100%;
+background-color: #a98ff9;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  height: 70px;
+  object-fit: contain;
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.searchInput {
+  width: 650px;
+  height: 38px;
+  border: none;
+  padding: 0 15px;
+  outline: none;
+}
+
+.searchBtn {
+  height: 38px;
+  width: 45px;
+  border: none;
+  background: #f5f5f5;
+  cursor: pointer;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+}
+
+.link {
+  text-decoration: none;
+  font-weight: 500;
+  color:black;
+  position: relative;
+  margin: 10px;
+}
+
+.link:hover {
+  color: #bf67b8;
+}
+
+.link.active {
+  color: #217e1a;
+}
+
+.cart {
+  color: #333;
+}
+
+.cart:hover {
+  color: #1a237e;
+}
